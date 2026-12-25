@@ -1,0 +1,10 @@
+
+Requirements
+ · TXT
+requests
+beautifulsoup4
+pandas
+numpy
+matplotlib
+seaborn
+notebook
